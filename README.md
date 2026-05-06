@@ -8,9 +8,9 @@
 
 ```yaml
 Name: Fayyaz Hussain Shah
-Email: fayyazhs107@gmail.com
-LinkedIn: https://www.linkedin.com/in/fayyazhs107/
-GitHub: https://github.com/Fayyaz6137
+
+Contact: +39 344 409 4736
+         +92 346 305 6137
 
 Education:
 
