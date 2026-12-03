@@ -1,16 +1,29 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&text=Hello,&nbsp;World!&height=100&section=header"/>
-</p>
+
+![banner](github-profile-banner.png)
 
 ---
 
+
 <h2> 👨🏻‍💻 &nbsp;Introduction</h2>
+
+<p align="center">
+<img src=https://capsule-render.vercel.app/api?type=waving&height=80&color=timeGradient&section=header&reversal=true&text=Hello+World+%21&textBg=false&fontColor=FFFF&fontSize=40&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60 />
+</p>
+
+<!--
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&text=Hello&nbsp;World!&height=100&section=header"/>
+</p>
+-->
+
 
 ```yaml
 Name: Fayyaz Hussain Shah
 
-Contact: +39 344 409 4736
-         +92 346 305 6137
+Contact:
+
+  - +39 344 409 4736
+  - +92 346 305 6137
 
 Education:
 
@@ -22,6 +35,10 @@ Experience:
    - Software Engineer (Backend & Data) - Alibaba Group (Daraz)
    - Software Engineer (Data & Automation) - JS Bank Ltd
 ```
+
+<p align="center">
+<img src=https://capsule-render.vercel.app/api?type=waving&height=80&color=timeGradient&section=footer&reversal=true&text=&textBg=false&fontSize=40&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60 />
+</p>
 
 
 <h2> 🛠️ &nbsp;Tech Stack</h2>
@@ -39,27 +56,32 @@ Experience:
 
 
 ## 📋 Boredom Stuff
-| S No. | Project                          | Type                                                                               | Description                                                                     | Link                                                                                  |
-|-------|----------------------------------|------------------------------------------------------------------------------------|---------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
-| 1     | Resaurant ERP                    |  `Backend Engineering - Django- Rest API - JWT - OAuth - Docker - Redis - Celery ` | A complete Scalable, Production Ready Docker Containerized Restaurnt ERP System | https://github.com/Fayyaz6137/Restaurant-Management-A-to-Z                            |
-| 2     |  GDP & Life Score ETL - Analysis | `Data Engineering`                                                                 | 200 + Countries GDP & Life Score Data ETL and Analysis                          | https://github.com/Fayyaz6137/200-Plus-Countries-GDP-and-Life-Ladder-ETL-and-Analysis |
-| 3     | HR Web Excel Automation          | `Web Dev - Django`                                                                 | Prima HR Excel Automation Django App                                            | https://github.com/Fayyaz6137/Prima_HR_Excel_Automation_Django                        |
-| 4     | House Price Predcition           | `Machine Learning`                                                                 | House Sale Price Prediciton                                                     | https://github.com/Fayyaz6137/House_Sale_Price_Prediction                             |
-| 5     | Web Portfolio                    | `Web Dev - Flask`                                                                  | Web Portfolio on Flask                                                          | https://github.com/Fayyaz6137/Web-Portfolio-Flask                                     |
-| 6     | Snake                            | `Turtle Graphics `                                                                 | Snake game in Python                                                            | https://github.com/Fayyaz6137/Snake-Game-in-Python                                    |
-| 7     | Ping Pong                        | `Turtle Graphics `                                                                 | Ping Pong game in Python                                                        | https://github.com/Fayyaz6137/Ping_Pong_Game_Python                                   |
-| 8     | Password Manager                 | `Encryption Decryption Python`                                                     | Generate and manage encryption and decryption of passwords in GUI               | https://github.com/Fayyaz6137/Password_Manager                                        |
-| 9     | Stock Market Alert               | `API`                                                                              | Whatsapp message with details regarding stock movement                          | https://github.com/Fayyaz6137/Stock-Market-WhatsApp-Alert                             |
-| 10    | Cheapest Fligth Alert            | `API`                                                                              | Email  with details of cheapest flight available                                | https://github.com/Fayyaz6137/Cheapest-Flight-Alert-                                  |
-| 11    | Play Ground                      | `Mini Projects`                                                                    | 10+ mini projects and games for practice                                        | https://github.com/Fayyaz6137/Play-Ground                                             |
+| S No. | Project                          | Type                                                                | Description                                                       | Link                                                                                  |
+|-------|----------------------------------|---------------------------------------------------------------------|-------------------------------------------------------------------|---------------------------------------------------------------------------------------|
+| 1     | Resaurant ERP                    | `Backend Engineering - Django- Rest API - JWT - OAuth - Docker - Redis - Celery ` | A complete Scalable, Production Ready Docker Containerized Restaurnt ERP System     | https://github.com/Fayyaz6137/Restaurant-Management-A-to-Z                            |
+| 2     |  GDP & Life Score ETL - Analysis | `Data Engineering, ETL`                                                  | 200 + Countries GDP & Life Score Data ETL and Analysis            | https://github.com/Fayyaz6137/200-Plus-Countries-GDP-and-Life-Ladder-ETL-and-Analysis |
+| 3     | HR Web Excel Automation          | `Data Engineering - Django`                                         | Prima HR Excel Automation Django App                              | https://github.com/Fayyaz6137/Prima_HR_Excel_Automation_Django                        |
+| 4     | House Price Predcition           | `Machine Learning`                                                  | House Sale Price Prediciton                                       | https://github.com/Fayyaz6137/House_Sale_Price_Prediction                             |
+| 5     | Web Portfolio                    | `Web Dev - Flask`                                                   | Web Portfolio on Flask                                            | https://github.com/Fayyaz6137/Web-Portfolio-Flask                                     |
+| 6     | Snake                            | `Turtle Graphics `                                                  | Snake game in Python                                              | https://github.com/Fayyaz6137/Snake-Game-in-Python                                    |
+| 7     | Ping Pong                        | `Turtle Graphics `                                                  | Ping Pong game in Python                                          | https://github.com/Fayyaz6137/Ping_Pong_Game_Python                                   |
+| 8     | Password Manager                 | `Encryption Decryption Python`                                      | Generate and manage encryption and decryption of passwords in GUI | https://github.com/Fayyaz6137/Password_Manager                                        |
+| 9     | Stock Market Alert               | `API`                                                               | Whatsapp message with details regarding stock movement            | https://github.com/Fayyaz6137/Stock-Market-WhatsApp-Alert                             |
+| 10    | Cheapest Fligth Alert            | `API`                                                               | Email  with details of cheapest flight available                  | https://github.com/Fayyaz6137/Cheapest-Flight-Alert-                                  |
+| 11    | Play Ground                      | `Mini Projects`                                                     | 10+ mini projects and games for practice                          | https://github.com/Fayyaz6137/Play-Ground                                             |
+
 
 
 ---
 
 
-
+<!--
+<p align="center">
+<img src=https://capsule-render.vercel.app/api?type=waving&height=80&color=timeGradient&section=footer&reversal=true&text=&textBg=false&fontSize=40&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60 />
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
   
 </p>
+-->
